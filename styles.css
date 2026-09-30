@@ -633,6 +633,27 @@ h3 {
   margin-bottom: 26px;
 }
 
+/* Product overview in the Why Critter Engine section. */
+.overview-video {
+  margin: 0 0 28px;
+}
+
+.overview-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #101315;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.overview-video video:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
 .cards {
   display: grid;
   gap: 14px;

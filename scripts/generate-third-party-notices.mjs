@@ -599,6 +599,7 @@ function renderPage({ appNotices, catalogNotices, textureNotices, dependencyNoti
             <p class="legal-updated">Generated ${escapeHtml(generatedDate)} from internal attribution sources and a production dependency license scan.</p>
           </div>
 
+${readRequired(path.join(outputDir, "video-footage.html"))}
           <section class="notice-section" aria-labelledby="notice-sources">
             <h2 id="notice-sources">Source Records</h2>
             <p>
