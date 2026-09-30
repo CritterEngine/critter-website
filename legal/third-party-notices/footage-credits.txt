@@ -65,3 +65,11 @@ Individual clips:
   https://droid-dataset.github.io/visualizer/videos/20d7e5d4/2023-06-25/Sun_Jun_25_18:43:09_2023/20655732.mp4
 
 Include these credits with the published video, such as in its description or accompanying credits page.
+
+## Perseverance model shown in simulation
+
+Credit NASA/JPL-Caltech. Rover modeling and texturing by Zareh Gorjian.
+Source: https://github.com/nasa-jpl/m2020-urdf-models
+Public release identifiers: URS307049, URS309682.
+Converted to an approximate MuJoCo model for Critter Engine; shown in edited simulation footage.
+This is not a flight-accurate dynamics model. NASA does not endorse Critter Engine.

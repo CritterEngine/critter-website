@@ -49,6 +49,7 @@ const ITEM_NAME_OVERRIDES = new Map([
 ]);
 
 const AUTHOR_OVERRIDES = new Map([
+  ["NASA Perseverance", ["NASA/JPL-Caltech", "Rover modeling and texturing by Zareh Gorjian"]],
   ["Franka Emika Panda", ["Google DeepMind / MuJoCo Menagerie"]],
   ["TetherIA Aero Hand Open", ["Copyright 2025 TetherIA Inc."]],
   ["MolmoSpaces THOR Object Subset", ["Allen Institute for AI"]],
